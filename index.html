@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="h1">Guess The Number</h1>
+    <p class="p">We have selected a random number between 1 and 100. See if you can guess it in 10 turns or fewer. We'll
+      tell you if your guess was too high or too low.</p>
+
+    <form class="form">
+      <label for="guessField">Enter a guess: </label>
+      <input type="text" id="guessField" class="guessField">
+      <input type="submit" value="Submit guess" class="guessSubmit">
+    </form>
+    <div class="validMsg">
+      <p class="vidMsg"></p>
+    </div>
+    <div class="resultParas">
+      <p class="guesses">Previous Guesses : <span id="guessesSpan"></span></p>
+
+      <p class="remaining">Guesses Remaining : <span id="remainingSpan">10</span></p>
+
+      <h3 class="lowOrHi"></h3>
+    </div>
+  </div>
+</body>
+<script src="script.js"></script>
+
+</html>
